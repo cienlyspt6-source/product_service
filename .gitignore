@@ -1,0 +1,14 @@
+/vendor/
+/node_modules/
+/.env
+/.env.local
+/.env.production
+/storage/app/
+/storage/framework/
+/storage/logs/
+/bootstrap/cache/
+/.phpunit.result.cache
+/.vscode/
+/.idea/
+/*.log
+.DS_Store
